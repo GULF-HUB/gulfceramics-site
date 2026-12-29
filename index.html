@@ -1,0 +1,728 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Gulf Ceramics Oman</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Cairo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: architectural catalogue. Warm paper ground, navy ink, one clay accent; a utility strip, a sticky main nav, wide image-led sections. Single committed light look. */
+:root{
+  color-scheme:light;
+  --paper:#f5f2ec; --card:#ffffff; --navy:#0E2138; --navy-2:#17304f; --teal:#16706B; --teal-dk:#0f5652; --clay:#6E4534; --clay-lt:#b98a6f;
+  --ink:#14202e; --mute:#5c6876; --line:#dcd6cb; --line-dk:rgba(255,255,255,.16); --warn:#8a5a00; --warn-bg:#fff4d6; --ok:#0f6b3c; --err:#a3261c;
+  --en:"Archivo","Segoe UI",system-ui,sans-serif; --ar:"Cairo","Segoe UI",Tahoma,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --f:var(--en);
+}
+html[lang=ar]{--f:var(--ar)}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--f);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:0}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.wrap{width:min(1240px,100%);margin-inline:auto;padding-inline:20px}
+h1,h2,h3{line-height:1.15;text-wrap:balance;letter-spacing:-.015em}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0;line-height:1.35}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+html[lang=ar] .eyebrow{font-family:var(--ar);letter-spacing:0;font-weight:600;font-size:14px}
+.sec{padding-block:64px}
+.sec.tint{background:#ece7dd}
+.sec.dark{background:var(--navy);color:#e9eef4}
+.sec.dark .eyebrow{color:#5fc4bb}
+.sec.dark .lead{color:#b5c2d1}
+.head{display:flex;flex-direction:column;gap:8px;margin-bottom:30px;max-width:70ch}
+.head h2{font-size:clamp(26px,3.6vw,40px);font-weight:800}
+.lead{color:var(--mute);font-size:17px;max-width:65ch}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+.row .head{margin:0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:4px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s;text-align:center}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-p{background:var(--clay);color:#fff}.btn-p:hover{background:#5a3829}
+.btn-wa{background:var(--teal);color:#fff}.btn-wa:hover{background:var(--teal-dk)}
+.btn-o{border-color:var(--navy);color:var(--navy);background:transparent}.btn-o:hover{background:var(--navy);color:#fff}
+.dark .btn-o,.hero .btn-o,.band .btn-o{border-color:rgba(255,255,255,.6);color:#fff}.dark .btn-o:hover,.hero .btn-o:hover,.band .btn-o:hover{background:#fff;color:var(--navy)}
+.btn-sm{padding:8px 13px;font-size:13.5px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.link{color:var(--teal);font-weight:600;border-bottom:1px solid currentColor}
+
+/* utility + nav */
+.util{background:var(--navy);color:#cfd9e4;font-size:13px}
+.util .wrap{display:flex;gap:18px;align-items:center;min-height:36px;flex-wrap:wrap}
+.util .sp{margin-inline-start:auto}
+.util a:hover{color:#fff}
+.lang{display:flex;gap:2px;align-items:center}
+.lang button{background:none;border:0;cursor:pointer;padding:4px 8px;border-radius:3px;color:#cfd9e4}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:700}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(245,242,236,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:flex;flex-direction:column;line-height:1.1;flex:none}
+.brand b{font-family:var(--en);font-weight:800;font-size:19px;letter-spacing:.08em;color:var(--navy)}
+.brand span{font-family:var(--ar);font-size:13px;color:var(--teal);font-weight:600}
+.menu{display:flex;gap:2px;margin-inline:auto;flex-wrap:wrap;justify-content:center}
+.menu a{padding:8px 9px;font-size:13.5px;font-weight:600;color:var(--ink);border-radius:3px;white-space:nowrap}
+html[lang=en] .menu a{text-transform:uppercase;letter-spacing:.03em;font-size:12.5px}
+.menu a:hover{color:var(--teal)}
+.menu a[aria-current=page]{color:var(--clay);box-shadow:inset 0 -2px 0 var(--clay)}
+.nav .acts{display:flex;gap:8px;flex:none}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;width:44px;height:44px;cursor:pointer;font-size:20px}
+@media(max-width:1180px){
+  .menu{display:none;position:absolute;top:100%;inset-inline:0;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;padding:10px 20px 18px;gap:0;max-height:calc(100vh - 110px);overflow:auto}
+  .menu.open{display:flex}.menu a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:15px!important}
+  .burger{display:block;margin-inline-start:auto}.nav .acts .btn-wa{display:none}
+}
+@media(max-width:560px){.util .hide-s{display:none}.nav .acts{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,33,56,.93) 0%,rgba(14,33,56,.72) 48%,rgba(14,33,56,.35) 100%)}
+html[dir=rtl] .hero::after{background:linear-gradient(270deg,rgba(14,33,56,.93) 0%,rgba(14,33,56,.72) 48%,rgba(14,33,56,.35) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-block:96px 84px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.hero h1{font-size:clamp(34px,5.6vw,66px);font-weight:800;max-width:17ch}
+.hero p{font-size:clamp(16px,1.6vw,19px);color:#d5dee8;max-width:56ch}
+.hero .eyebrow{color:#7fd3cb}
+.facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line-dk);margin-top:22px;width:100%}
+.facts div{padding:14px 26px 0 0;margin-inline-end:26px;font-size:13.5px;color:#b9c6d4;display:flex;flex-direction:column}
+.facts b{color:#fff;font-size:15px;font-weight:600}
+.phead{background:var(--navy);color:#fff;padding-block:46px}
+.phead h1{font-size:clamp(28px,4.4vw,46px);font-weight:800}
+.phead p{color:#b9c6d4;max-width:65ch;margin-top:10px}
+.crumb{font-size:13px;color:#8fa2b8;margin-bottom:10px}
+.crumb a:hover{color:#fff}
+
+/* grids */
+.g{display:grid;gap:18px}
+.g4{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.g3{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.cat{position:relative;display:flex;align-items:flex-end;min-height:230px;border-radius:6px;overflow:hidden;background:var(--navy-2) center/cover;color:#fff}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,33,56,.92) 5%,rgba(14,33,56,.15) 70%);transition:opacity .3s}
+.cat:hover::after{opacity:.8}
+.cat div{position:relative;z-index:1;padding:16px;display:flex;flex-direction:column;gap:2px;width:100%}
+.cat b{font-size:19px}
+.cat small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:#9fd9d3}
+.pt{border-top:2px solid var(--clay);padding-top:14px;display:flex;flex-direction:column;gap:6px}
+.pt b{font-size:17px}
+.pt p{color:var(--mute);font-size:15px}
+.dark .pt p{color:#b5c2d1}.dark .pt{border-color:var(--clay-lt)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.box h3{font-size:19px}
+.box p{color:var(--mute);font-size:15px}
+.num{font-family:var(--mono);font-size:12px;color:var(--clay)}
+
+/* product cards */
+.pc{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.pc .ph{aspect-ratio:4/3;background:#e6e1d7 center/cover;position:relative;display:block}
+.pc .ph .noimg{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center;padding:12px}
+.pc .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{font-size:17px}
+.pc .meta{font-size:13.5px;color:var(--mute)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);border-radius:3px;padding:2px 7px;color:var(--navy);background:#faf8f4;font-variant-numeric:tabular-nums}
+.pc .cta{margin-top:auto;padding-top:10px}
+.tbc{display:inline-block;font-size:12px;background:var(--warn-bg);color:var(--warn);border:1px dashed #d9b866;border-radius:3px;padding:1px 7px;font-weight:600}
+.ph-box{border:1.5px dashed #c9b98f;background:#fffaf0;border-radius:6px;padding:20px;color:#6b5a2b;font-size:15px;display:flex;flex-direction:column;gap:6px}
+.ph-box b{color:var(--warn)}
+
+/* catalogue */
+.cata{display:grid;grid-template-columns:270px 1fr;gap:28px;align-items:start}
+.filters{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;position:sticky;top:90px;display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 110px);overflow:auto}
+.filters h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:6px}
+html[lang=ar] .filters h3{letter-spacing:0;font-size:14px}
+.filters label{display:flex;gap:8px;align-items:center;font-size:14.5px;padding:3px 0;cursor:pointer}
+.filters label span{margin-inline-start:auto;color:var(--mute);font-size:12px;font-family:var(--mono)}
+.search{display:flex;gap:8px;margin-bottom:16px}
+.search input{flex:1;min-width:0;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:#fff}
+.count{font-size:14px;color:var(--mute);margin-bottom:14px}
+@media(max-width:900px){.cata{grid-template-columns:1fr}.filters{position:static;max-height:none}.filters details>div{padding-top:10px}}
+
+/* product detail */
+.pd{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:start}
+.pd .main{aspect-ratio:4/3;background:#e6e1d7 center/cover;border-radius:6px;border:1px solid var(--line)}
+.thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.thumbs button{width:84px;height:62px;border-radius:4px;border:2px solid transparent;background:#e6e1d7 center/cover;cursor:pointer}
+.thumbs button[aria-pressed=true]{border-color:var(--clay)}
+.spec{width:100%;border-collapse:collapse;font-size:15px}
+.spec th,.spec td{text-align:start;padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.spec th{color:var(--mute);font-weight:500;width:42%}
+@media(max-width:860px){.pd{grid-template-columns:1fr}}
+
+/* inspiration */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.insp{position:relative;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:#e6e1d7;padding:0;cursor:zoom-in;display:block;width:100%}
+.insp img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.insp span{position:absolute;inset-inline-start:10px;bottom:10px;background:rgba(14,33,56,.85);color:#fff;font-size:13px;padding:4px 9px;border-radius:3px}
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(8,16,28,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px}
+.lightbox img{max-height:78vh;border-radius:6px}
+
+/* forms */
+form.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.f .full{grid-column:1/-1}
+.f label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{padding:11px 12px;border:1px solid #c9c2b5;border-radius:4px;background:#fff;font-weight:400;width:100%}
+.f textarea{min-height:110px;resize:vertical}
+.f .req::after{content:" *";color:var(--err)}
+.f .err{color:var(--err);font-size:13px;font-weight:500}
+.hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0;padding:0;margin:-1px}
+.f small{font-weight:400;color:var(--mute)}
+@media(max-width:640px){form.f{grid-template-columns:1fr}}
+.done{border:1px solid #9ccdb3;background:#eefaf3;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.done h3{color:var(--ok)}
+.done pre{white-space:pre-wrap;font-family:var(--mono);font-size:13px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:12px;max-height:220px;overflow:auto}
+
+/* misc */
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
+.split img{border-radius:6px;border:1px solid var(--line);width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.info{display:grid;gap:14px}
+.info div{display:flex;flex-direction:column}
+.info dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.info dd{font-size:17px;font-weight:600}
+.tel{direction:ltr;unicode-bidi:isolate;user-select:all}
+.open{display:inline-flex;align-items:center;gap:7px;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);width:max-content;font-weight:500}
+.open i{width:8px;height:8px;border-radius:50%;background:#98a3ae}.open.on i{background:#23b26d}
+details.faq{border-bottom:1px solid var(--line);padding:14px 0}
+details.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.faq summary::after{content:"+";font-family:var(--mono);color:var(--clay)}
+details.faq[open] summary::after{content:"–"}
+details.faq p{margin-top:8px;color:var(--mute);max-width:75ch}
+.band{background:var(--clay);color:#fff;padding-block:52px}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.band h2{font-size:clamp(24px,3.2vw,34px);max-width:22ch}
+.band .btn-p{background:#fff;color:var(--clay)}
+.prose{max-width:75ch;display:flex;flex-direction:column;gap:14px}
+.prose h2{font-size:22px;margin-top:10px}
+.prose p,.prose li{color:#3b4755}
+
+footer{background:var(--navy);color:#b9c6d4;padding-block:48px 28px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:28px}
+footer h4{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+html[lang=ar] footer h4{letter-spacing:0;font-size:15px}
+footer a{display:block;padding:3px 0}footer a:hover{color:#fff}
+footer .legal{border-top:1px solid var(--line-dk);margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+footer .legal a{display:inline;margin-inline-end:14px}
+@media(max-width:820px){footer .cols{grid-template-columns:1fr 1fr}}
+
+.fab{position:fixed;inset-inline-end:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.fab svg{width:26px;height:26px}
+.mbar{display:none}
+@media(max-width:760px){
+  .fab{display:none}
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px))}
+  .mbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset-inline:0;bottom:0;z-index:60;background:var(--navy);color:#fff;padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid var(--line-dk)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 2px 8px;font-size:11px}
+  .mbar a.q{background:var(--clay)}
+  .mbar svg{width:20px;height:20px}
+  .sec{padding-block:44px}.hero .wrap{padding-block:60px 48px}
+}
+.preview-note{background:var(--warn-bg);color:var(--warn);font-size:13px;text-align:center;padding:6px 12px;border-bottom:1px solid #e6cf8f}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cat::after{transition:none}}
+</style>
+<div id="app"></div>
+<script>
+/* =====================================================================
+   GULF CERAMICS — CONTENT FILE
+   Everything shown on the website lives here. Change text, add a product,
+   a project, a news item, a testimonial or a showroom by editing this file.
+   null = "not confirmed yet": the site shows a "to be confirmed" marker
+   in preview and hides the row on the live site.
+   ===================================================================== */
+window.GC = {
+  preview: true,               // true = show "to be confirmed" markers. Set false for the live site.
+  company: {
+    name: "Gulf Ceramics LLC",
+    nameAr: "الخليج للسيراميك ش.م.م",
+    phone: "+968 9199 6500",
+    whatsapp: "96891996500",
+    email: null,                 // public enquiry email — to be confirmed
+    instagram: "https://www.instagram.com/gulfceramics/",
+    site: "https://gulfceramicsoman.com/"
+  },
+  showrooms: [{
+    name: { en: "Al Mabela Showroom", ar: "معرض المعبيلة" },
+    address: { en: "Al Mabela Road 10, Muscat, Sultanate of Oman", ar: "طريق المعبيلة 10، مسقط، سلطنة عُمان" },
+    phone: "+968 9199 6500", whatsapp: "96891996500", email: null,
+    hours: [
+      { en: "Saturday – Thursday: 9:00 – 13:00 and 17:00 – 21:30", ar: "السبت – الخميس: 9:00 – 13:00 و 17:00 – 21:30" },
+      { en: "Friday: closed", ar: "الجمعة: مغلق" }
+    ],
+    map: "https://www.google.com/maps/search/?api=1&query=Gulf+Ceramics+Al+Mabela+Muscat",
+    photos: ["showroom-front.jpg", "showroom-in-1.jpg", "showroom-in-2.jpg", "showroom-in-3.jpg"]
+  }],
+
+  categories: [
+    { id: "floor", en: "Floor Tiles", ar: "بلاط الأرضيات", img: "tile-stone-grey.jpg" },
+    { id: "wall", en: "Wall Tiles", ar: "بلاط الجدران", img: "tile-white-diagonal.jpg" },
+    { id: "porcelain", en: "Porcelain Tiles", ar: "بلاط البورسلان", img: "tile-lightning.jpg" },
+    { id: "full-body", en: "Full Body Porcelain", ar: "بورسلان كامل الجسم", img: "tile-grey-gold.jpg" },
+    { id: "bathroom", en: "Bathroom Tiles", ar: "بلاط الحمّامات", img: "bath-5.jpg" },
+    { id: "outdoor-parking", en: "Outdoor & Parking Tiles", ar: "بلاط خارجي ومواقف", img: "tile-terrazzo.jpg" },
+    { id: "large-format", en: "Large Format Tiles", ar: "بلاط المقاسات الكبيرة", img: "tile-white-bold.jpg" },
+    { id: "project", en: "Project Solutions", ar: "حلول المشاريع", img: "showroom-in-3.jpg", route: "contractors" },
+    { id: "ceramic", en: "Ceramic Tiles", ar: "بلاط السيراميك" },
+    { id: "kitchen", en: "Kitchen Tiles", ar: "بلاط المطابخ" },
+    { id: "commercial", en: "Commercial Tiles", ar: "بلاط تجاري" },
+    { id: "special", en: "Special Application Tiles", ar: "بلاط الاستخدامات الخاصة" }
+  ],
+
+  /* PRODUCTS. Fill a null when Gulf Ceramics confirms it. cats = category ids above. */
+  products: [
+    /* --- photographed in the Al Mabela showroom --- */
+    { slug: "white-bold-vein", name: { en: "White, Bold Vein", ar: "أبيض بعروق عريضة" }, images: ["tile-white-bold.jpg", "idea-living.jpg"], sizes: ["60×120"], type: "Porcelain", cats: ["porcelain", "large-format"], source: "showroom" },
+    { slug: "grey-gold-vein", name: { en: "Grey with Gold Vein", ar: "رمادي بعروق ذهبية" }, images: ["tile-grey-gold.jpg", "idea-bath.jpg"], sizes: ["60×120"], type: "Porcelain", cats: ["porcelain", "large-format"], source: "showroom" },
+    { slug: "white-diagonal-vein", name: { en: "White, Diagonal Vein", ar: "أبيض بعروق مائلة" }, images: ["tile-white-diagonal.jpg"], sizes: ["60×120"], type: "Porcelain", cats: ["porcelain", "large-format"], source: "showroom" },
+    { slug: "terrazzo", name: { en: "Terrazzo", ar: "تيرازو" }, images: ["tile-terrazzo.jpg", "idea-kitchen.jpg"], sizes: ["60×120"], type: "Porcelain", cats: ["porcelain", "large-format"], source: "showroom" },
+    { slug: "soft-white", name: { en: "Soft White", ar: "أبيض ناعم" }, images: ["tile-soft-white.jpg"], sizes: ["60×120"], type: "Porcelain", cats: ["porcelain", "large-format"], source: "showroom" },
+    { slug: "white-branching-vein", name: { en: "White, Branching Vein", ar: "أبيض بعروق متشعبة" }, images: ["tile-lightning.jpg"], sizes: ["60×120"], type: "Porcelain", cats: ["porcelain", "large-format"], source: "showroom" },
+    { slug: "stone-grey", name: { en: "Stone Grey", ar: "رمادي حجري" }, images: ["tile-stone-grey.jpg", "bath-5.jpg"], sizes: ["60×120"], type: "Porcelain", cats: ["porcelain", "large-format"], source: "showroom" },
+    /* --- collection designs (group catalogue). remote = picture file name on the group site --- */
+    { slug: "antique-travertine-cream", name: { en: "Antique Travertine Cream" }, remote: "Antique-Travertine-Cream", sizes: ["60×60", "30×60"], finishes: ["Matt", "Glossy"], source: "collection" },
+    { slug: "armano-marble-brown", name: { en: "Armano Marble Brown" }, remote: "Armano-Marble-Brown", sizes: ["60×120"], source: "collection" },
+    { slug: "classic-statuario", name: { en: "Classic Statuario" }, remote: "Classic-Statuario", sizes: ["60×60", "30×60"], finishes: ["Matt", "Glossy"], source: "collection" },
+    { slug: "concrete-ivory", name: { en: "Concrete Ivory" }, remote: "Concrete-Ivory", sizes: ["30×60"], source: "collection" },
+    { slug: "dalton-beige", name: { en: "Dalton Beige" }, remote: "Dalton-Beige", sizes: ["60×60", "30×60"], finishes: ["Glossy"], source: "collection" },
+    { slug: "electra-beige", name: { en: "Electra Beige" }, remote: "Electra-Beige", sizes: ["30×60"], source: "collection" },
+    { slug: "erik-white-satuario", name: { en: "Erik White Satuario" }, remote: "Erik-White-Satuario", sizes: ["30×60"], source: "collection" },
+    { slug: "jordan-silver", name: { en: "Jordan Silver" }, remote: "Jordan-Silver", sizes: ["60×60", "30×60"], finishes: ["Glossy"], source: "collection" },
+    { slug: "juparana-onyx-white", name: { en: "Juparana Onyx White" }, remote: "Juparana-Onyx-White", sizes: ["30×60"], source: "collection" },
+    { slug: "marmos-white", name: { en: "Marmos White" }, remote: "Marmos-White-600X600", sizes: ["60×120", "60×60", "30×60"], source: "collection" },
+    { slug: "paradise-cerama", name: { en: "Paradise Cerama" }, remote: "Paradise-Cerama", sizes: ["60×120", "60×60", "30×60"], source: "collection" },
+    { slug: "planito-white", name: { en: "Planito White" }, remote: "Planito-White", sizes: ["60×60", "30×60"], source: "collection" },
+    { slug: "rocket-grey", name: { en: "Rocket Grey" }, remote: "Rocket-Grey", sizes: ["60×120", "60×60", "30×60"], finishes: ["Matt", "Glossy"], source: "collection" },
+    { slug: "roman-satvario", name: { en: "Roman Satvario" }, remote: "Roman-Satvario", sizes: ["60×60", "30×60"], source: "collection" },
+    { slug: "satuario-natural", name: { en: "Satuario Natural" }, remote: "Satuario-Natural", sizes: ["30×60"], source: "collection" },
+    { slug: "tavertino-ivory", name: { en: "Tavertino Ivory" }, remote: "Tavertino-Ivory", sizes: ["60×120", "30×60"], source: "collection" },
+    { slug: "verolina-brown", name: { en: "Verolina Brown" }, remote: "Verolina-Brown", sizes: ["30×60"], source: "collection" }
+  ],
+  remoteBase: "https://meracuscera.us/wp-content/uploads/2025/11/", remoteExt: ".png",
+
+  /* BRANDS / ORIGINS — add only verified entries: {name, logo, origin:{en,ar}, cats:[], about:{en,ar}} */
+  brands: [],
+
+  inspiration: [
+    { img: "idea-living.jpg", cat: "living", en: "Living room, white marble look", ar: "غرفة معيشة بمظهر الرخام الأبيض", product: "white-bold-vein" },
+    { img: "idea-kitchen.jpg", cat: "kitchen", en: "Kitchen, terrazzo floor", ar: "مطبخ بأرضية تيرازو", product: "terrazzo" },
+    { img: "idea-bath.jpg", cat: "bathroom", en: "Bathroom, grey and gold vein", ar: "حمّام رمادي بعروق ذهبية", product: "grey-gold-vein" },
+    { img: "bath-5.jpg", cat: "bathroom", en: "Bathroom, grey stone", ar: "حمّام بالحجر الرمادي", product: "stone-grey" },
+    { img: "bath-3.jpg", cat: "bathroom", en: "Bathroom, warm grey", ar: "حمّام رمادي دافئ" },
+    { img: "bath-1.jpg", cat: "bathroom", en: "Bathroom, beige wood look", ar: "حمّام بيج بمظهر الخشب" },
+    { img: "bath-2.jpg", cat: "bathroom", en: "Bathroom, herringbone floor", ar: "حمّام بأرضية متعرّجة" },
+    { img: "bath-4.jpg", cat: "bathroom", en: "Bathroom, cream", ar: "حمّام كريمي" },
+    { img: "bath-6.jpg", cat: "bathroom", en: "Bathroom, travertine look", ar: "حمّام بمظهر الترافرتين" }
+  ],
+  inspirationCats: [
+    ["living", "Living Room", "غرفة المعيشة"], ["majlis", "Majlis", "المجلس"], ["bedroom", "Bedroom", "غرفة النوم"], ["bathroom", "Bathroom", "الحمّام"],
+    ["kitchen", "Kitchen", "المطبخ"], ["villa", "Villa", "الفلل"], ["outdoor", "Outdoor", "خارجي"], ["commercial", "Commercial", "تجاري"],
+    ["hospitality", "Hospitality", "الضيافة"], ["modern", "Modern Interiors", "تصاميم عصرية"], ["luxury", "Luxury Interiors", "تصاميم فاخرة"], ["minimal", "Minimal Interiors", "تصاميم بسيطة"]
+  ],
+
+  /* PROJECTS — verified only: {name:{en,ar}, location, type, images:[], products:[slugs], application, text:{en,ar}} */
+  projects: [],
+  projectCats: [["residential", "Residential", "سكني"], ["villas", "Villas", "فلل"], ["commercial", "Commercial", "تجاري"], ["hospitality", "Hospitality", "ضيافة"], ["retail", "Retail", "تجزئة"], ["office", "Office", "مكاتب"], ["outdoor", "Outdoor", "خارجي"], ["bathroom", "Bathroom", "حمّامات"], ["large-format", "Large Format", "مقاسات كبيرة"]],
+
+  /* TESTIMONIALS — real customers only: {quote:{en,ar}, name, company} */
+  testimonials: [],
+
+  /* NEWS — {title:{en,ar}, date:"2026-10-01", cat, img, summary:{en,ar}, body:{en,ar}} */
+  news: [],
+  newsCats: [["New Products", "منتجات جديدة"], ["New Collections", "مجموعات جديدة"], ["Showroom Updates", "أخبار المعرض"], ["Project Updates", "أخبار المشاريع"], ["Company News", "أخبار الشركة"], ["Tile Guides", "دليل البلاط"], ["Design Inspiration", "أفكار التصميم"], ["Product Care", "العناية بالمنتج"], ["Industry Updates", "أخبار القطاع"]],
+
+  /* SERVICES — ok:true = confirmed as offered. ok:false = shown with a marker in preview, hidden live. */
+  services: [
+    { ok: true, en: ["Product Consultation", "Talk to our showroom team about the right tile for your space."], ar: ["استشارة المنتجات", "تحدّث مع فريق المعرض لاختيار البلاط المناسب لمساحتك."] },
+    { ok: true, en: ["Tile Selection Assistance", "See tiles side by side in the showroom and compare sizes and finishes."], ar: ["المساعدة في اختيار البلاط", "شاهد البلاط جنباً إلى جنب في المعرض وقارن المقاسات والتشطيبات."] },
+    { ok: true, en: ["Project Quotation", "Send your requirement or BOQ and receive a quotation."], ar: ["عروض أسعار المشاريع", "أرسل متطلباتك أو جدول الكميات واحصل على عرض سعر."] },
+    { ok: true, en: ["Product Availability Enquiry", "Ask which designs and sizes are in stock now."], ar: ["الاستفسار عن التوفر", "اسأل عن التصاميم والمقاسات المتوفرة حالياً."] },
+    { ok: false, en: ["Contractor Support", "A direct line for contractors on running jobs."], ar: ["دعم المقاولين", "خط مباشر للمقاولين في المشاريع الجارية."] },
+    { ok: false, en: ["Project Material Planning", "Help with quantities and phasing for larger jobs."], ar: ["تخطيط مواد المشروع", "المساعدة في الكميات والمراحل للمشاريع الكبيرة."] },
+    { ok: false, en: ["Delivery Coordination", "Arranging delivery to site."], ar: ["تنسيق التوصيل", "ترتيب التوصيل إلى الموقع."] },
+    { ok: false, en: ["Large Project Support", "Supply planning for developments and multi-unit projects."], ar: ["دعم المشاريع الكبيرة", "تخطيط التوريد للمجمّعات والمشاريع متعددة الوحدات."] },
+    { ok: false, en: ["Commercial / Project Assistance", "Guidance on tiles for commercial spaces."], ar: ["المساعدة في المشاريع التجارية", "إرشاد حول البلاط المناسب للمساحات التجارية."] }
+  ],
+
+  about: {
+    who: { en: "Gulf Ceramics LLC supplies ceramic and porcelain tiles in the Sultanate of Oman. Customers choose their tiles at our showroom on Al Mabela Road, Muscat, for homes, commercial spaces and projects.", ar: "الخليج للسيراميك ش.م.م تورّد بلاط السيراميك والبورسلان في سلطنة عُمان. يختار العملاء بلاطهم من معرضنا في طريق المعبيلة بمسقط، للمنازل والمساحات التجارية والمشاريع." },
+    story: null,
+    mission: { draft: true, en: "To help every customer in Oman choose the right tile with honest guidance, dependable quality and reliable service.", ar: "أن نساعد كل عميل في عُمان على اختيار البلاط المناسب بإرشاد صادق وجودة يُعتمد عليها وخدمة موثوقة." },
+    vision: { draft: true, en: "To be a trusted name for tiles and ceramic solutions for homes and projects across Oman.", ar: "أن نكون اسماً موثوقاً للبلاط وحلول السيراميك للمنازل والمشاريع في أنحاء عُمان." },
+    commitment: { draft: true, en: "We show the real tile, explain what suits the job, and quote clearly.", ar: "نعرض البلاط الحقيقي، ونوضّح ما يناسب العمل، ونقدّم عرض سعر واضحاً." },
+    approach: { draft: true, en: "Listen to the requirement, shortlist suitable tiles, confirm sizes and quantities, then quote.", ar: "نستمع للمتطلبات، نرشّح البلاط المناسب، نؤكّد المقاسات والكميات، ثم نقدّم العرض." }
+  },
+  values: [
+    ["Customer Focus", "التركيز على العميل"], ["Quality", "الجودة"], ["Reliability", "الموثوقية"], ["Integrity", "النزاهة"], ["Professional Service", "خدمة احترافية"],
+    ["Innovation", "الابتكار"], ["Responsibility", "المسؤولية"], ["Long-Term Relationships", "علاقات طويلة الأمد"], ["Project Excellence", "إتقان المشاريع"]
+  ],
+  why: [
+    { en: ["Quality Products", "Ceramic and porcelain tiles you can inspect in the showroom before you buy."], ar: ["منتجات ذات جودة", "بلاط سيراميك وبورسلان يمكنك معاينته في المعرض قبل الشراء."] },
+    { en: ["Wide Product Selection", "Floor, wall, bathroom, kitchen and large format tiles in several sizes."], ar: ["تشكيلة واسعة", "بلاط للأرضيات والجدران والحمّامات والمطابخ ومقاسات كبيرة بعدة أحجام."] },
+    { en: ["Professional Guidance", "Help choosing size, finish and design for the space."], ar: ["إرشاد احترافي", "مساعدة في اختيار المقاس والتشطيب والتصميم المناسب للمساحة."] },
+    { en: ["Project Support", "Quotations against your BOQ or drawings."], ar: ["دعم المشاريع", "عروض أسعار بناءً على جدول الكميات أو المخططات."] },
+    { en: ["Reliable Service", "Clear answers on availability and quotation."], ar: ["خدمة موثوقة", "إجابات واضحة عن التوفر وعروض الأسعار."] },
+    { en: ["Customer Satisfaction", "We want you to be happy with the tile long after it is laid."], ar: ["رضا العملاء", "نريدك راضياً عن البلاط بعد تركيبه بوقت طويل."] },
+    { en: ["Modern Designs", "Marble, stone, concrete and terrazzo looks."], ar: ["تصاميم عصرية", "مظاهر الرخام والحجر والخرسانة والتيرازو."] },
+    { en: ["Residential & Commercial Solutions", "For villas, apartments, shops, offices and projects."], ar: ["حلول سكنية وتجارية", "للفلل والشقق والمحلات والمكاتب والمشاريع."] }
+  ],
+
+  /* FAQ — a: null means the answer is waiting for Gulf Ceramics to confirm */
+  faq: [
+    { q: { en: "How do I get a quotation?", ar: "كيف أحصل على عرض سعر؟" }, a: { en: "Use the Get a Quote form or WhatsApp us with the product, size and quantity. For projects you can share a BOQ or drawing.", ar: "استخدم نموذج طلب عرض السعر أو راسلنا على واتساب مع المنتج والمقاس والكمية. للمشاريع يمكنك مشاركة جدول الكميات أو المخطط." } },
+    { q: { en: "Where is the showroom and when is it open?", ar: "أين المعرض وما مواعيد العمل؟" }, a: { en: "Al Mabela Road 10, Muscat. Saturday to Thursday 9:00–13:00 and 17:00–21:30. Closed on Friday.", ar: "طريق المعبيلة 10، مسقط. من السبت إلى الخميس 9:00–13:00 و 17:00–21:30. مغلق يوم الجمعة." } },
+    { q: { en: "Which tile sizes do you offer?", ar: "ما مقاسات البلاط المتوفرة؟" }, a: { en: "Sizes in our range include 30×60, 50×50, 60×60, 60×90 and 60×120 cm. Ask us which designs are available in each size.", ar: "تشمل تشكيلتنا المقاسات 30×60 و 50×50 و 60×60 و 60×90 و 60×120 سم. اسألنا عن التصاميم المتوفرة في كل مقاس." } },
+    { q: { en: "Can I see the tile before I order?", ar: "هل يمكنني رؤية البلاط قبل الطلب؟" }, a: { en: "Yes. Visit the Al Mabela showroom to see tiles in full size.", ar: "نعم. زر معرض المعبيلة لمشاهدة البلاط بحجمه الكامل." } },
+    { q: { en: "How do contractors and project teams send an enquiry?", ar: "كيف يرسل المقاولون وفرق المشاريع استفساراتهم؟" }, a: { en: "Use the Project Enquiry form on the Contractors & Projects page, or WhatsApp us your BOQ.", ar: "استخدم نموذج استفسار المشاريع في صفحة المقاولين والمشاريع، أو أرسل جدول الكميات عبر واتساب." } },
+    { q: { en: "Which tiles are suitable for outdoor areas and parking?", ar: "ما البلاط المناسب للمساحات الخارجية والمواقف؟" }, a: null },
+    { q: { en: "Do you deliver, and to which areas?", ar: "هل توفّرون التوصيل وإلى أي مناطق؟" }, a: null },
+    { q: { en: "Can I get a sample?", ar: "هل يمكنني الحصول على عيّنة؟" }, a: null },
+    { q: { en: "How do I check if a product is in stock?", ar: "كيف أتحقق من توفر منتج؟" }, a: { en: "Send the product name and size on WhatsApp and our team will confirm availability.", ar: "أرسل اسم المنتج والمقاس عبر واتساب وسيؤكد فريقنا التوفر." } }
+  ]
+};
+</script>
+<script>
+(function(){
+"use strict";
+const D=window.GC,C=D.company;
+let lang="en";
+try{const s=localStorage.getItem("gc-lang");if(s==="ar"||s==="en")lang=s}catch(e){}
+const S={
+ home:["Home","الرئيسية"],about:["About Us","من نحن"],products:["Products","المنتجات"],brands:["Brands","العلامات"],inspiration:["Tile Inspiration","أفكار البلاط"],
+ projects:["Projects","المشاريع"],services:["Services","الخدمات"],contractors:["Contractors & Projects","المقاولون والمشاريع"],why:["Why Gulf Ceramics","لماذا الخليج للسيراميك"],
+ showroom:["Showroom","المعرض"],news:["News & Insights","الأخبار والمقالات"],contact:["Contact","اتصل بنا"],quote:["Get a Quote","اطلب عرض سعر"],wa:["WhatsApp","واتساب"],waus:["WhatsApp Us","راسلنا على واتساب"],
+ faq:["FAQ","الأسئلة الشائعة"],callback:["Request a Call Back","اطلب معاودة الاتصال"],privacy:["Privacy Policy","سياسة الخصوصية"],terms:["Terms & Conditions","الشروط والأحكام"],
+ explore:["Explore Products","تصفّح المنتجات"],reqprice:["Request Price","اطلب السعر"],viewp:["View Products","عرض المنتجات"],enq:["Enquire Now","استفسر الآن"],call:["Call Now","اتصل الآن"],
+ dir:["Get Directions","الاتجاهات"],details:["View details","عرض التفاصيل"],all:["View all","عرض الكل"],search:["Search","بحث"],menu:["Menu","القائمة"],
+ tbc:["To be confirmed","قيد التأكيد"],draft:["Draft wording, to be approved","صياغة مبدئية بانتظار الاعتماد"],
+ heroH:["Premium Tiles & Ceramic Solutions for Modern Spaces","بلاط فاخر وحلول سيراميك للمساحات العصرية"],
+ heroP:["Quality ceramic and porcelain solutions for residential, commercial and project applications across Oman.","حلول سيراميك وبورسلان ذات جودة للتطبيقات السكنية والتجارية والمشاريع في أنحاء عُمان."],
+ heroE:["Gulf Ceramics LLC · Sultanate of Oman","الخليج للسيراميك ش.م.م · سلطنة عُمان"],
+ cats:["Product Categories","فئات المنتجات"],catsP:["Start with where the tile will go.","ابدأ من المكان الذي سيُركَّب فيه البلاط."],
+ feat:["Featured Products","منتجات مختارة"],featP:["Photographed in our Al Mabela showroom.","صُوّرت في معرضنا بالمعبيلة."],
+ inspP:["Finished rooms to help you picture the tile in place.","غرف جاهزة تساعدك على تخيّل البلاط في مكانه."],
+ viz:["Design visualisations, not photos of completed sites.","تصوّرات تصميمية وليست صور مواقع منفّذة."],
+ projP:["Completed work by Gulf Ceramics customers.","أعمال منجزة لعملاء الخليج للسيراميك."],
+ projEmpty:["Project photos will be added here once Gulf Ceramics supplies verified projects.","ستُضاف صور المشاريع هنا عند توفير مشاريع موثّقة من الخليج للسيراميك."],
+ brandsH:["Brands & Product Origins","العلامات ومصادر المنتجات"],brandsEmpty:["Brand names, logos and countries of origin will be listed here once Gulf Ceramics confirms them.","ستُدرج أسماء العلامات وشعاراتها وبلدان المنشأ هنا بعد تأكيدها من الخليج للسيراميك."],
+ testi:["Customer Testimonials","آراء العملاء"],testiEmpty:["Real customer reviews will appear here. None are published until a customer agrees to be quoted.","ستظهر هنا آراء العملاء الحقيقية. لا يُنشر أي رأي قبل موافقة العميل."],
+ newsEmpty:["No articles yet. New products, showroom updates and tile guides will be posted here.","لا توجد مقالات بعد. ستُنشر هنا المنتجات الجديدة وأخبار المعرض وأدلة البلاط."],
+ latest:["Latest News","آخر الأخبار"],visit:["Visit the Showroom","زر المعرض"],
+ finalH:["Tell us what you need and we will quote it.","أخبرنا بما تحتاج وسنقدّم لك عرض السعر."],
+ address:["Address","العنوان"],hours:["Opening Hours","ساعات العمل"],phone:["Phone","الهاتف"],email:["Email","البريد الإلكتروني"],
+ open:["Open now","مفتوح الآن"],closed:["Closed now","مغلق الآن"],
+ who:["Who We Are","من نحن"],story:["Our Story","قصتنا"],mission:["Mission","الرسالة"],vision:["Vision","الرؤية"],values:["Core Values","القيم الأساسية"],commit:["Our Commitment","التزامنا"],approach:["Our Approach","أسلوبنا"],
+ storyPh:["Company history, founding year and milestones go here once Gulf Ceramics management provides them.","يُضاف هنا تاريخ الشركة وسنة التأسيس وأهم المحطات عند تزويدنا بها من إدارة الخليج للسيراميك."],
+ type:["Product Type","نوع المنتج"],size:["Size","المقاس"],finish:["Finish","التشطيب"],range:["Range","المجموعة"],cat:["Category","الفئة"],
+ thickness:["Thickness","السماكة"],surface:["Surface","السطح"],application:["Application","الاستخدام"],brand:["Brand","العلامة"],origin:["Country of Origin","بلد المنشأ"],
+ inout:["Indoor / Outdoor","داخلي / خارجي"],use:["Residential / Commercial","سكني / تجاري"],code:["Product Code","رمز المنتج"],variants:["Available Variants","الخيارات المتوفرة"],
+ tech:["Technical Information","المعلومات الفنية"],sheet:["Datasheet","ورقة البيانات"],
+ srcShow:["In the showroom","في المعرض"],srcColl:["Collection design","من تصاميم المجموعة"],
+ searchPh:["Search by name, code, size, brand, category or application, e.g. 60x120","ابحث بالاسم أو الرمز أو المقاس أو العلامة أو الفئة أو الاستخدام، مثال 60x120"],
+ found:["products found","منتج"],none:["No products are listed here yet. Clear the filters or ask us on WhatsApp.","لا توجد منتجات مطابقة. امسح الفلاتر أو اسألنا عبر واتساب."],clear:["Clear filters","مسح الفلاتر"],
+ noPhoto:["Photo on request","الصورة عند الطلب"],onReq:["Price on request. We do not publish prices online.","السعر عند الطلب. لا ننشر الأسعار على الموقع."],
+ desc:["Description","الوصف"],descShow:["Porcelain tile on display at the Al Mabela showroom. Ask us for full specifications and current availability.","بلاط بورسلان معروض في معرض المعبيلة. اسألنا عن المواصفات الكاملة والتوفر الحالي."],
+ descColl:["A design from our group collection. Ask us about availability in Oman and the sizes in stock.","تصميم من مجموعة شركتنا. اسألنا عن التوفر في عُمان والمقاسات الموجودة."],
+ related:["More products","منتجات أخرى"],
+ fName:["Full Name","الاسم الكامل"],fCompany:["Company","الشركة"],fJob:["Job Title","المسمّى الوظيفي"],fPhone:["Phone","الهاتف"],fWa:["WhatsApp","واتساب"],fEmail:["Email","البريد الإلكتروني"],
+ fPType:["Project Type","نوع المشروع"],fPLoc:["Project Location","موقع المشروع"],fStage:["Project Stage","مرحلة المشروع"],fProd:["Product Required","المنتج المطلوب"],fSize:["Tile Size","مقاس البلاط"],
+ fQty:["Estimated Quantity","الكمية التقديرية"],fDate:["Required Delivery Date","تاريخ التسليم المطلوب"],fDeliv:["Delivery Requirement","متطلبات التوصيل"],fMsg:["Message","الرسالة"],fMore:["Additional Requirements","متطلبات إضافية"],
+ fBoq:["Upload BOQ","رفع جدول الكميات"],fDraw:["Upload Drawing","رفع المخطط"],fRef:["Upload Reference Image / PDF","رفع صورة مرجعية / PDF"],fFiles:["Upload BOQ / Drawing / Reference Image","رفع جدول الكميات / المخطط / صورة مرجعية"],
+ fTime:["Preferred Contact Time","الوقت المفضّل للاتصال"],fSubj:["Subject","الموضوع"],
+ sQuote:["Request Quotation","اطلب عرض السعر"],sProj:["Send Project Enquiry","أرسل استفسار المشروع"],sCall:["Request Callback","اطلب معاودة الاتصال"],sContact:["Send Message","أرسل الرسالة"],
+ required:["This field is required.","هذا الحقل مطلوب."],badPhone:["Enter a valid phone number.","أدخل رقم هاتف صحيحاً."],badEmail:["Enter a valid email address.","أدخل بريداً إلكترونياً صحيحاً."],
+ doneH:["Your request is ready to send","طلبك جاهز للإرسال"],doneP:["Press the button to send it to our team on WhatsApp. If you chose files, attach them in the WhatsApp chat.","اضغط الزر لإرساله إلى فريقنا عبر واتساب. إن اخترت ملفات فأرفقها في محادثة واتساب."],
+ sendWa:["Send on WhatsApp","أرسل عبر واتساب"],copy:["Copy text","نسخ النص"],copied:["Copied","تم النسخ"],edit:["Edit request","تعديل الطلب"],
+ fileNote:["Files are sent through WhatsApp after you submit.","تُرسل الملفات عبر واتساب بعد الإرسال."],
+ forWho:["Who we work with","مع من نعمل"],projEnq:["Project Enquiry","استفسار مشروع"],projQ:["Request Project Quotation","اطلب عرض سعر مشروع"],talk:["Talk to Our Team","تحدّث مع فريقنا"],
+ conP:["A direct route for contractors, developers and design teams to get tiles quoted against a BOQ or drawing.","طريق مباشر للمقاولين والمطوّرين وفرق التصميم للحصول على عروض أسعار بناءً على جدول الكميات أو المخطط."],
+ svcP:["How we help before and after you choose a tile.","كيف نساعدك قبل اختيار البلاط وبعده."],
+ follow:["Follow us","تابعنا"],footAbout:["Ceramic and porcelain tiles for homes, commercial spaces and projects in Oman.","بلاط سيراميك وبورسلان للمنازل والمساحات التجارية والمشاريع في عُمان."],
+ rights:["© Gulf Ceramics LLC. All Rights Reserved.","© الخليج للسيراميك ش.م.م. جميع الحقوق محفوظة."],
+ previewNote:["Preview copy. Yellow markers show details waiting for Gulf Ceramics to confirm; they are hidden on the live site.","نسخة معاينة. العلامات الصفراء تشير إلى بيانات بانتظار تأكيد الخليج للسيراميك وتُخفى في الموقع المباشر."],
+ mCall:["Call","اتصال"],mQuote:["Quote","عرض سعر"],mSearch:["Search","بحث"],mDir:["Directions","الاتجاهات"],
+ general:["General enquiry","استفسار عام"],enqShow:["Showroom enquiry","استفسار عن المعرض"]
+};
+const t=k=>S[k]?S[k][lang==="ar"?1:0]:k;
+const L=o=>o==null?"":(typeof o==="string"?o:(o[lang]??o.en??""));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tbc=(txt)=>D.preview?`<span class="tbc">${esc(txt||t("tbc"))}</span>`:"";
+const waLink=(text)=>`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(text)}`;
+const telHref="tel:"+C.phone.replace(/\s/g,"");
+const IC={
+ wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z" stroke-linejoin="round"/></svg>',
+ tel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke-linejoin="round"/></svg>',
+ doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7" stroke-linejoin="round"/></svg>',
+ search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.800 7 11 7 11Z"/><circle cx="12" cy="10" r="2.500"/></svg>'
+};
+function track(ev,data){(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:ev,lang},data||{}))}
+const NAV=["home","about","products","brands","inspiration","projects","services","contractors","why","showroom","news","contact"];
+const img=f=>"assets/"+f;
+const pName=p=>L(p.name);
+const pImgs=p=>p.images?p.images.map(img):(p.remote?[D.remoteBase+p.remote+D.remoteExt]:[]);
+const catName=id=>{const c=D.categories.find(c=>c.id===id);return c?L(c):id};
+const norm=s=>String(s||"").toLowerCase().replace(/[×*]/g,"x").replace(/\s+/g,"");
+
+/* ---------- shared pieces ---------- */
+function pCard(p){
+  const im=pImgs(p)[0];
+  return `<article class="pc"><a class="ph" href="#p-${p.slug}" aria-label="${esc(pName(p))}">${im?`<img src="${esc(im)}" alt="${esc(pName(p))} ${(p.sizes||[]).join(", ")} tile" loading="lazy" style="width:100%;height:100%;object-fit:cover" onerror="this.outerHTML='<span class=noimg>${esc(t("noPhoto"))}</span>'">`:`<span class="noimg">${esc(t("noPhoto"))}</span>`}</a>
+  <div class="bd"><h3><a href="#p-${p.slug}">${esc(pName(p))}</a></h3>
+  <div class="meta">${esc(p.source==="showroom"?t("srcShow"):t("srcColl"))}${p.type?" · "+esc(p.type):""}</div>
+  <div class="tags">${(p.sizes||[]).map(s=>`<span class="tag">${s}</span>`).join("")}${(p.finishes||[]).map(s=>`<span class="tag">${esc(s)}</span>`).join("")}</div>
+  <div class="cta"><a class="btn btn-o btn-sm" href="#p-${p.slug}">${t("details")}</a><a class="btn btn-wa btn-sm" data-track="product_enquiry" data-p="${p.slug}" target="_blank" rel="noopener" href="${waLink(`Product enquiry: ${p.name.en}${p.code?" ("+p.code+")":""} ${(p.sizes||[]).join(" / ")}`)}">${IC.wa}${t("reqprice")}</a></div></div></article>`;
+}
+function phead(title,sub,crumb){return `<section class="phead"><div class="wrap"><div class="crumb"><a href="#home">${t("home")}</a> / ${crumb||esc(title)}</div><h1>${esc(title)}</h1>${sub?`<p>${esc(sub)}</p>`:""}</div></section>`}
+function phBox(text){return D.preview?`<div class="ph-box"><b>${t("tbc")}</b><span>${esc(text)}</span></div>`:""}
+function finalBand(){return `<section class="band"><div class="wrap"><h2>${t("finalH")}</h2><div class="cta"><a class="btn btn-p" href="#quote">${t("quote")}</a><a class="btn btn-o" target="_blank" rel="noopener" data-track="whatsapp_click" href="${waLink("Quote request")}">${IC.wa}${t("waus")}</a></div></div></section>`}
+function hoursOpen(){
+  const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Muscat",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
+  const g=k=>p.find(x=>x.type===k).value,m=(+g("hour"))*60+(+g("minute"));
+  return g("weekday")!=="Fri"&&((m>=540&&m<780)||(m>=1020&&m<1290));
+}
+function showroomBlock(s,full){
+  const on=hoursOpen();
+  return `<div class="split"><div>${full?`<div class="g" style="grid-template-columns:repeat(2,1fr);gap:10px">${s.photos.map((f,i)=>`<img src="${img(f)}" alt="Gulf Ceramics ${esc(s.name.en)} photo ${i+1}" loading="lazy">`).join("")}</div>`:`<img src="${img(s.photos[0])}" alt="Gulf Ceramics showroom front, Al Mabela, Muscat" loading="lazy">`}</div>
+  <div><div class="eyebrow">${t("showroom")}</div><h2 style="font-size:clamp(24px,3vw,34px);margin:6px 0 18px">${esc(L(s.name))}</h2>
+  <dl class="info"><div><dt>${t("address")}</dt><dd>${esc(L(s.address))}</dd></div>
+  <div><dt>${t("hours")}</dt>${s.hours.map(h=>`<dd style="font-weight:500">${esc(L(h))}</dd>`).join("")}<dd><span class="open ${on?"on":""}"><i></i>${on?t("open"):t("closed")}</span></dd></div>
+  <div><dt>${t("phone")} · ${t("wa")}</dt><dd><span class="tel">${s.phone}</span></dd></div>
+  <div><dt>${t("email")}</dt><dd>${s.email?esc(s.email):tbc()||"—"}</dd></div></dl>
+  <div class="cta" style="margin-top:20px"><a class="btn btn-o" data-track="phone_click" href="${telHref}">${IC.tel}${t("call")}</a><a class="btn btn-wa" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("Showroom enquiry")}">${IC.wa}${t("wa")}</a><a class="btn btn-o" data-track="directions_click" target="_blank" rel="noopener" href="${s.map}">${IC.pin}${t("dir")}</a><a class="btn btn-p" href="#quote">${t("quote")}</a></div></div></div>`;
+}
+
+/* ---------- forms ---------- */
+const PTYPES=[["Residential","سكني"],["Villa","فيلا"],["Commercial","تجاري"],["Hospitality","ضيافة"],["Retail","تجزئة"],["Office","مكاتب"],["Outdoor","خارجي"],["Other","أخرى"]];
+const STAGES=[["Planning","تخطيط"],["Design","تصميم"],["Tender","مناقصة"],["Under construction","قيد الإنشاء"],["Finishing","تشطيب"]];
+const SIZES=["30×60","50×50","60×60","60×90","60×120"];
+const FORMS={
+ quote:{title:"Quote request",submit:"sQuote",fields:[["name","fName","text",1],["company","fCompany","text"],["phone","fPhone","tel",1],["whatsapp","fWa","tel"],["email","fEmail","email"],["ptype","fPType","select",0,PTYPES],["ploc","fPLoc","text"],["product","fProd","text",1],["size","fSize","select",0,SIZES.map(s=>[s,s])],["qty","fQty","text"],["delivery","fDeliv","text"],["message","fMsg","area"],["files","fFiles","file"]]},
+ project:{title:"Project enquiry",submit:"sProj",fields:[["name","fName","text",1],["company","fCompany","text",1],["job","fJob","text"],["phone","fPhone","tel",1],["whatsapp","fWa","tel"],["email","fEmail","email"],["ptype","fPType","select",1,PTYPES],["ploc","fPLoc","text"],["stage","fStage","select",0,STAGES],["product","fProd","text"],["size","fSize","select",0,SIZES.map(s=>[s,s])],["qty","fQty","text"],["date","fDate","date"],["more","fMore","area"],["boq","fBoq","file"],["drawing","fDraw","file"],["ref","fRef","file"]]},
+ callback:{title:"Call back request",submit:"sCall",fields:[["name","fName","text",1],["phone","fPhone","tel",1],["whatsapp","fWa","tel"],["time","fTime","text"],["subject","fSubj","text"],["message","fMsg","area"]]},
+ contact:{title:"General enquiry",submit:"sContact",fields:[["name","fName","text",1],["phone","fPhone","tel",1],["email","fEmail","email"],["subject","fSubj","text"],["message","fMsg","area",1]]}
+};
+function formHTML(kind,prefill){
+  const F=FORMS[kind];
+  return `<div id="fw-${kind}"><form class="f" id="form-${kind}" data-kind="${kind}" novalidate>
+  <label class="hp" aria-hidden="true">Leave empty<input type="text" name="website" id="${kind}-website" tabindex="-1" autocomplete="off"></label>
+  ${F.fields.map(([n,lab,type,req,opts])=>{
+    const id=`${kind}-${n}`,cls=(type==="area"||type==="file")?"full":"";
+    let ctl;
+    if(type==="select")ctl=`<select id="${id}" name="${n}" ${req?"required":""}><option value="">—</option>${opts.map(o=>`<option value="${esc(o[0])}">${esc(lang==="ar"?o[1]:o[0])}</option>`).join("")}</select>`;
+    else if(type==="area")ctl=`<textarea id="${id}" name="${n}" maxlength="1500" ${req?"required":""}></textarea>`;
+    else if(type==="file")ctl=`<input id="${id}" name="${n}" type="file" accept=".pdf,.jpg,.jpeg,.png,.xls,.xlsx,.dwg" multiple><small>${t("fileNote")} PDF, JPG, PNG, XLSX, DWG.</small>`;
+    else ctl=`<input id="${id}" name="${n}" type="${type}" maxlength="160" ${req?"required":""} ${type==="tel"?'inputmode="tel" autocomplete="tel"':""} ${n==="name"?'autocomplete="name"':""} ${type==="email"?'autocomplete="email"':""} value="${prefill&&prefill[n]?esc(prefill[n]):""}">`;
+    return `<label class="${cls}" for="${id}"><span class="${req?"req":""}">${t(lab)}</span>${ctl}<span class="err" id="${id}-err" role="alert"></span></label>`}).join("")}
+  <div class="full"><button class="btn btn-p" type="submit">${t(F.submit)}</button></div></form></div>`;
+}
+function bindForms(root){
+  root.querySelectorAll("form.f").forEach(form=>{
+    form.addEventListener("submit",e=>{
+      e.preventDefault();
+      const kind=form.dataset.kind,F=FORMS[kind];
+      if(form.querySelector('[name=website]').value)return; // spam trap
+      let ok=true,first=null;const lines=[F.title+" — gulfceramicsoman.com"];
+      F.fields.forEach(([n,lab,type,req])=>{
+        const el=form.elements[n],err=form.querySelector(`#${kind}-${n}-err`);let msg="";
+        if(type==="file"){if(el.files.length)lines.push(`${S[lab][0]}: ${[...el.files].map(f=>f.name).join(", ")} (to attach)`);return}
+        const v=el.value.trim();
+        if(req&&!v)msg=t("required");
+        else if(v&&type==="tel"&&!/^[+0-9][0-9\s\-()]{6,18}$/.test(v))msg=t("badPhone");
+        else if(v&&type==="email"&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))msg=t("badEmail");
+        err.textContent=msg;el.setAttribute("aria-invalid",msg?"true":"false");
+        if(msg){ok=false;first=first||el}else if(v)lines.push(`${S[lab][0]}: ${v}`);
+      });
+      if(!ok){first.focus();return}
+      const text=lines.join("\n");
+      track(kind==="project"?"project_enquiry":kind==="quote"?"quote_request":kind==="callback"?"callback_request":"contact_form_submit",{});
+      const wrap=document.getElementById("fw-"+kind);form.hidden=true;
+      const done=document.createElement("div");done.className="done";done.setAttribute("role","status");
+      done.innerHTML=`<h3>${t("doneH")}</h3><p>${t("doneP")}</p><pre dir="ltr"></pre>
+      <div class="cta"><a class="btn btn-wa" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink(text)}">${IC.wa}${t("sendWa")}</a><a class="btn btn-o" data-track="phone_click" href="${telHref}">${IC.tel}${t("call")} <span class="tel">${C.phone}</span></a>${C.email?`<a class="btn btn-o" data-track="email_click" href="mailto:${C.email}?subject=${encodeURIComponent(F.title)}&body=${encodeURIComponent(text)}">${t("email")}</a>`:""}<button type="button" class="btn btn-o" data-copy>${t("copy")}</button><button type="button" class="btn btn-o" data-edit>${t("edit")}</button></div>`;
+      done.querySelector("pre").textContent=text;
+      done.querySelector("[data-copy]").addEventListener("click",ev=>{const b=ev.currentTarget;(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>{b.textContent=t("copied")}).catch(()=>{const r=document.createRange();r.selectNodeContents(done.querySelector("pre"));const s=getSelection();s.removeAllRanges();s.addRange(r)})});
+      done.querySelector("[data-edit]").addEventListener("click",()=>{done.remove();form.hidden=false});
+      wrap.appendChild(done);done.scrollIntoView({block:"center"});
+    });
+  });
+}
+
+/* ---------- pages ---------- */
+const P={};
+P.home=()=>{
+  const s=D.showrooms[0],feat=D.products.filter(p=>p.source==="showroom").slice(0,4);
+  return `<section class="hero"><img class="poster" src="${img("showroom-poster.jpg")}" alt=""><video autoplay muted loop playsinline preload="metadata" poster="${img("showroom-poster.jpg")}" aria-label="Inside the Gulf Ceramics showroom, Al Mabela"><source src="${img("showroom.mp4")}" type="video/mp4"></video>
+  <div class="wrap"><div class="eyebrow">${t("heroE")}</div><h1>${t("heroH")}</h1><p>${t("heroP")}</p>
+  <div class="cta"><a class="btn btn-p" href="#products">${t("explore")}</a><a class="btn btn-o" href="#quote">${t("quote")}</a><a class="btn btn-wa" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("General enquiry")}">${IC.wa}${t("waus")}</a></div>
+  <div class="facts"><div><b>${esc(L(s.address))}</b>${t("showroom")}</div><div><b><span class="tel">${C.phone}</span></b>${t("phone")} · ${t("wa")}</div><div><b>30×60 · 50×50 · 60×60 · 60×90 · 60×120</b>${t("size")} (cm)</div></div></div></section>
+  <section class="sec"><div class="wrap"><div class="head"><div class="eyebrow">${t("products")}</div><h2>${t("cats")}</h2><p class="lead">${t("catsP")}</p></div>
+  <div class="g g4">${D.categories.slice(0,8).map(c=>`<a class="cat" href="#${c.route||"c-"+c.id}" style="background-image:url(${img(c.img)})"><div><b>${esc(L(c))}</b><small>${t("viewp").toUpperCase()}</small></div></a>`).join("")}</div></div></section>
+  <section class="sec dark"><div class="wrap"><div class="row"><div class="head"><div class="eyebrow">${t("why")}</div><h2>${t("why")}</h2></div><a class="btn btn-o" href="#why">${t("all")}</a></div>
+  <div class="g g4">${D.why.slice(0,4).map(w=>`<div class="pt"><b>${esc(L(w)[0])}</b><p>${esc(L(w)[1])}</p></div>`).join("")}</div></div></section>
+  <section class="sec"><div class="wrap"><div class="row"><div class="head"><div class="eyebrow">${t("products")}</div><h2>${t("feat")}</h2><p class="lead">${t("featP")}</p></div><a class="btn btn-o" href="#products">${t("all")}</a></div><div class="g g4">${feat.map(pCard).join("")}</div></div></section>
+  <section class="sec tint"><div class="wrap"><div class="row"><div class="head"><div class="eyebrow">${t("inspiration")}</div><h2>${t("inspiration")}</h2><p class="lead">${t("inspP")}</p></div><a class="btn btn-o" href="#inspiration">${t("all")}</a></div>
+  <div class="g g3">${D.inspiration.slice(0,3).map(i=>`<a class="insp" href="#inspiration"><img src="${img(i.img)}" alt="${esc(i.en)}" loading="lazy"><span>${esc(L(i))}</span></a>`).join("")}</div><p class="lead" style="font-size:13px;margin-top:12px">${t("viz")}</p></div></section>
+  <section class="sec"><div class="wrap"><div class="row"><div class="head"><div class="eyebrow">${t("projects")}</div><h2>${t("projects")}</h2><p class="lead">${t("projP")}</p></div><a class="btn btn-o" href="#projects">${t("all")}</a></div>${projectsGrid(3)}</div></section>
+  <section class="sec tint"><div class="wrap"><div class="row"><div class="head"><div class="eyebrow">${t("brands")}</div><h2>${t("brandsH")}</h2></div><a class="btn btn-o" href="#brands">${t("all")}</a></div>${brandsGrid()}</div></section>
+  <section class="sec"><div class="wrap"><div class="row"><div class="head"><div class="eyebrow">${t("services")}</div><h2>${t("services")}</h2><p class="lead">${t("svcP")}</p></div><a class="btn btn-o" href="#services">${t("all")}</a></div>${servicesGrid(4)}</div></section>
+  <section class="sec tint"><div class="wrap"><div class="head"><div class="eyebrow">${t("testi")}</div><h2>${t("testi")}</h2></div>${testiGrid()}</div></section>
+  <section class="sec"><div class="wrap"><div class="row"><div class="head"><div class="eyebrow">${t("news")}</div><h2>${t("latest")}</h2></div><a class="btn btn-o" href="#news">${t("all")}</a></div>${newsGrid(3)}</div></section>
+  <section class="sec tint"><div class="wrap">${showroomBlock(s)}</div></section>${finalBand()}`;
+};
+function projectsGrid(n){const a=D.projects.slice(0,n||99);return a.length?`<div class="g g3">${a.map(p=>`<article class="pc"><span class="ph"><img src="${img(p.images[0])}" alt="${esc(L(p.name))}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></span><div class="bd"><h3>${esc(L(p.name))}</h3><div class="meta">${esc(p.location||"")} · ${esc(p.type||"")}</div><p class="meta">${esc(L(p.text))}</p></div></article>`).join("")}</div>`:(phBox(t("projEmpty"))||`<p class="lead">${t("projEmpty")}</p>`)}
+function brandsGrid(){return D.brands.length?`<div class="g g4">${D.brands.map(b=>`<div class="box">${b.logo?`<img src="${img(b.logo)}" alt="${esc(b.name)} logo" style="height:48px;object-fit:contain;object-position:left">`:""}<h3>${esc(b.name)}</h3><p>${t("origin")}: ${esc(L(b.origin))}</p><p>${esc(L(b.about))}</p><a class="link" href="#products">${t("viewp")}</a></div>`).join("")}</div>`:(phBox(t("brandsEmpty"))||`<p class="lead">${t("brandsEmpty")}</p>`)}
+function servicesGrid(n){const a=D.services.filter(s=>s.ok||D.preview).slice(0,n||99);return `<div class="g g4">${a.map((s,i)=>`<div class="box"><span class="num">${String(i+1).padStart(2,"0")}</span><h3>${esc(L(s)[0])}</h3><p>${esc(L(s)[1])}</p>${s.ok?"":tbc()}</div>`).join("")}</div>`}
+function testiGrid(){return D.testimonials.length?`<div class="g g3">${D.testimonials.map(x=>`<blockquote class="box"><p>“${esc(L(x.quote))}”</p><b>${esc(x.name)}</b><span class="meta">${esc(x.company||"")}</span></blockquote>`).join("")}</div>`:(phBox(t("testiEmpty"))||`<p class="lead">${t("testiEmpty")}</p>`)}
+function newsGrid(n){const a=D.news.slice(0,n||99);return a.length?`<div class="g g3">${a.map(x=>`<article class="pc">${x.img?`<span class="ph"><img src="${img(x.img)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"></span>`:""}<div class="bd"><div class="meta">${esc(x.date)} · ${esc(x.cat)}</div><h3>${esc(L(x.title))}</h3><p class="meta">${esc(L(x.summary))}</p></div></article>`).join("")}</div>`:`<p class="lead">${t("newsEmpty")}</p><div class="chips" style="margin-top:14px">${D.newsCats.map(c=>`<span class="tag">${esc(c[lang==="ar"?1:0])}</span>`).join("")}</div>`}
+
+P.about=()=>{const A=D.about,blk=(k,o)=>`<div class="box"><h3>${t(k)}</h3><p>${esc(L(o))}</p>${o&&o.draft?tbc(t("draft")):""}</div>`;
+  return phead(t("about"),L(A.who))+`<section class="sec"><div class="wrap"><div class="split"><div><div class="eyebrow">${t("who")}</div><h2 style="font-size:clamp(24px,3vw,34px);margin:6px 0 14px">${esc(lang==="ar"?C.nameAr:C.name)}</h2><p class="lead">${esc(L(A.who))}</p>
+  <h3 style="margin:26px 0 8px">${t("story")}</h3>${A.story?`<p class="lead">${esc(L(A.story))}</p>`:(phBox(t("storyPh"))||"")}</div><img src="${img("showroom-in-1.jpg")}" alt="Inside the Gulf Ceramics showroom" loading="lazy"></div></div></section>
+  <section class="sec tint"><div class="wrap"><div class="g g2">${blk("mission",A.mission)}${blk("vision",A.vision)}${blk("commit",A.commitment)}${blk("approach",A.approach)}</div></div></section>
+  <section class="sec dark"><div class="wrap"><div class="head"><div class="eyebrow">${t("values")}</div><h2>${t("values")}</h2></div><div class="g" style="grid-template-columns:repeat(auto-fill,minmax(190px,1fr))">${D.values.map((v,i)=>`<div class="pt"><span class="num" style="color:#d9a98c">${String(i+1).padStart(2,"0")}</span><b>${esc(v[lang==="ar"?1:0])}</b></div>`).join("")}</div></div></section>`+finalBand()};
+
+P.why=()=>phead(t("why"))+`<section class="sec"><div class="wrap"><div class="g g4">${D.why.map(w=>`<div class="pt"><b>${esc(L(w)[0])}</b><p>${esc(L(w)[1])}</p></div>`).join("")}</div></div></section>`+finalBand();
+
+/* catalogue */
+const F={q:"",type:new Set(),size:new Set(),finish:new Set(),cat:new Set(),source:new Set()};
+const FDEF=[["cat","cat",p=>p.cats||[],catName],["type","type",p=>p.type?[p.type]:[]],["size","size",p=>p.sizes||[]],["finish","finish",p=>p.finishes||[]],["source","range",p=>[p.source],v=>v==="showroom"?t("srcShow"):t("srcColl")],
+  ["thickness","thickness",p=>p.thickness?[p.thickness]:[]],["surface","surface",p=>p.surface?[p.surface]:[]],["application","application",p=>p.application||[]],["brand","brand",p=>p.brand?[p.brand]:[]],["origin","origin",p=>p.origin?[p.origin]:[]],["inout","inout",p=>p.indoor?[p.indoor]:[]],["use","use",p=>p.use?[p.use]:[]]];
+FDEF.forEach(d=>{if(!F[d[0]])F[d[0]]=new Set()});
+function matches(p){
+  for(const [k,,get] of FDEF){if(F[k].size&&!get(p).some(v=>F[k].has(v)))return false}
+  if(F.q){const hay=norm([p.name.en,p.name.ar,p.code,p.type,p.brand,(p.sizes||[]).join(" "),(p.finishes||[]).join(" "),(p.cats||[]).map(catName).join(" "),(p.cats||[]).join(" "),(p.application||[]).join(" ")].join(" "));
+    if(!norm(F.q).split(",").every(tok=>hay.includes(tok)))return false}
+  return true;
+}
+function gridHTML(){const a=D.products.filter(matches);return `<div class="count" aria-live="polite"><b>${a.length}</b> ${t("found")}</div>${a.length?`<div class="g g3">${a.map(pCard).join("")}</div>`:`<div class="box"><p>${t("none")}</p><div class="cta"><button class="btn btn-o btn-sm" type="button" data-clear>${t("clear")}</button><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${waLink("Product enquiry: "+F.q)}">${IC.wa}${t("waus")}</a></div></div>`}`}
+P.products=()=>{
+  const groups=FDEF.map(([k,lab,get,fmt])=>{const m=new Map();D.products.forEach(p=>get(p).forEach(v=>m.set(v,(m.get(v)||0)+1)));
+    if(!m.size)return "";return `<div><h3>${t(lab)}</h3>${[...m].map(([v,n])=>`<label><input type="checkbox" data-f="${k}" value="${esc(v)}" ${F[k].has(v)?"checked":""}>${esc(fmt?fmt(v):v)}<span>${n}</span></label>`).join("")}</div>`}).join("");
+  return phead(t("products"),t("onReq"))+`<section class="sec"><div class="wrap"><form class="search" role="search" id="psearch"><label class="hp" for="pq">${t("search")}</label><input id="pq" type="search" placeholder="${esc(t("searchPh"))}" value="${esc(F.q)}" autocomplete="off"><button class="btn btn-p" type="submit">${IC.search}${t("search")}</button></form>
+  <div class="cata"><aside class="filters" aria-label="Filters">${groups}<button class="btn btn-o btn-sm" type="button" data-clear>${t("clear")}</button></aside><div id="pgrid">${gridHTML()}</div></div></div></section>`+finalBand();
+};
+function bindProducts(root){
+  const grid=root.querySelector("#pgrid");if(!grid)return;
+  const redraw=()=>{grid.innerHTML=gridHTML()};
+  root.querySelector("#pq").addEventListener("input",e=>{F.q=e.target.value;redraw()});
+  root.querySelector("#psearch").addEventListener("submit",e=>{e.preventDefault();track("product_search",{q:F.q})});
+  root.querySelectorAll("[data-f]").forEach(c=>c.addEventListener("change",()=>{c.checked?F[c.dataset.f].add(c.value):F[c.dataset.f].delete(c.value);redraw()}));
+  root.addEventListener("click",e=>{if(e.target.closest("[data-clear]")){F.q="";FDEF.forEach(d=>F[d[0]].clear());render()}});
+}
+P.product=(slug)=>{
+  const p=D.products.find(x=>x.slug===slug);if(!p)return P.products();
+  const ims=pImgs(p),name=pName(p),msg=`${p.name.en}${p.code?" ("+p.code+")":""} ${(p.sizes||[]).join(" / ")}`;
+  const row=(lab,val)=>val?`<tr><th>${t(lab)}</th><td>${val}</td></tr>`:(D.preview?`<tr><th>${t(lab)}</th><td>${tbc()}</td></tr>`:"");
+  track("product_view",{product:p.slug});
+  return phead(name,null,`<a href="#products">${t("products")}</a> / ${esc(name)}`)+`<section class="sec"><div class="wrap"><div class="pd"><div>
+  <div class="main" id="pmain" role="img" aria-label="${esc(name)}" style="${ims[0]?`background-image:url('${esc(ims[0])}')`:""}"></div>
+  ${ims.length>1?`<div class="thumbs">${ims.map((u,i)=>`<button type="button" aria-pressed="${i===0}" aria-label="Image ${i+1}" data-im="${esc(u)}" style="background-image:url('${esc(u)}')"></button>`).join("")}</div>`:""}</div>
+  <div><div class="eyebrow">${esc(p.source==="showroom"?t("srcShow"):t("srcColl"))}</div><h2 style="font-size:clamp(24px,3vw,34px);margin:6px 0 10px">${esc(name)}</h2>
+  <div class="tags" style="margin-bottom:14px">${(p.sizes||[]).map(s=>`<span class="tag">${s} cm</span>`).join("")}${(p.finishes||[]).map(s=>`<span class="tag">${esc(s)}</span>`).join("")}</div>
+  <p class="lead" style="font-size:15.500px">${p.desc?esc(L(p.desc)):(p.source==="showroom"?t("descShow"):t("descColl"))}</p>
+  <p style="margin:12px 0 16px;font-weight:600;color:var(--clay)">${t("onReq")}</p>
+  <div class="cta"><a class="btn btn-p" data-track="product_enquiry" target="_blank" rel="noopener" href="${waLink("Request price: "+msg)}">${t("reqprice")}</a><a class="btn btn-o" href="#quote" data-prefill="${esc(msg)}">${t("quote")}</a><a class="btn btn-wa" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("Product enquiry: "+msg)}">${IC.wa}${t("waus")}</a></div>
+  <h3 style="margin:26px 0 6px">${t("tech")}</h3><table class="spec">
+  ${row("code",p.code&&esc(p.code))}${row("type",p.type&&esc(p.type))}${row("size",(p.sizes||[]).length?p.sizes.map(s=>s+" cm").join(", "):null)}${row("thickness",p.thickness&&esc(p.thickness))}${row("finish",(p.finishes||[]).length?esc(p.finishes.join(", ")):null)}
+  ${row("surface",p.surface&&esc(p.surface))}${row("application",p.application&&esc(p.application.join(", ")))}${row("inout",p.indoor&&esc(p.indoor))}${row("use",p.use&&esc(p.use))}${row("brand",p.brand&&esc(p.brand))}${row("origin",p.origin&&esc(p.origin))}
+  ${row("variants",(p.sizes||[]).length*Math.max(1,(p.finishes||[]).length)>1?esc((p.sizes||[]).flatMap(s=>(p.finishes&&p.finishes.length?p.finishes:[""]).map(f=>(s+" "+f).trim())).join(" · ")):null)}
+  ${p.datasheet?`<tr><th>${t("sheet")}</th><td><a class="link" href="${img(p.datasheet)}" target="_blank" rel="noopener">PDF</a></td></tr>`:""}</table></div></div></div></section>
+  <section class="sec tint"><div class="wrap"><div class="head"><h2>${t("related")}</h2></div><div class="g g4">${D.products.filter(x=>x.slug!==p.slug&&x.source===p.source).slice(0,4).map(pCard).join("")}</div></div></section>`+finalBand();
+};
+P.brands=()=>phead(t("brandsH"))+`<section class="sec"><div class="wrap">${brandsGrid()}<div class="cta" style="margin-top:22px"><a class="btn btn-p" href="#products">${t("viewp")}</a></div></div></section>`+finalBand();
+let inspCat="all";
+P.inspiration=()=>{const a=D.inspiration.filter(i=>inspCat==="all"||i.cat===inspCat);
+  return phead(t("inspiration"),t("inspP"))+`<section class="sec"><div class="wrap"><div class="chips" role="group" aria-label="${t("cat")}"><button class="chip" type="button" data-ic="all" aria-pressed="${inspCat==="all"}">${lang==="ar"?"الكل":"All"}</button>${D.inspirationCats.map(c=>`<button class="chip" type="button" data-ic="${c[0]}" aria-pressed="${inspCat===c[0]}">${esc(c[lang==="ar"?2:1])}</button>`).join("")}</div>
+  ${a.length?`<div class="g g3">${a.map(i=>`<div><button class="insp" type="button" data-lb="${img(i.img)}" data-cap="${esc(L(i))}"><img src="${img(i.img)}" alt="${esc(i.en)}" loading="lazy"><span>${esc(L(i))}</span></button><div class="cta" style="margin-top:8px">${i.product?`<a class="btn btn-o btn-sm" href="#p-${i.product}">${t("viewp")}</a>`:`<a class="btn btn-o btn-sm" href="#products">${t("viewp")}</a>`}<a class="btn btn-wa btn-sm" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("Enquiry about: "+i.en)}">${t("enq")}</a></div></div>`).join("")}</div>`:(phBox(lang==="ar"?"ستُضاف صور هذه الفئة عند توفّرها.":"Photos for this category will be added when Gulf Ceramics supplies them.")||`<p class="lead">${lang==="ar"?"لا توجد صور بعد.":"No photos yet."}</p>`)}
+  <p class="lead" style="font-size:13px;margin-top:16px">${t("viz")}</p></div></section>`+finalBand()};
+P.projects=()=>phead(t("projects"),t("projP"))+`<section class="sec"><div class="wrap"><div class="chips">${D.projectCats.map(c=>`<span class="tag">${esc(c[lang==="ar"?2:1])}</span>`).join("")}</div>${projectsGrid()}<div class="cta" style="margin-top:22px"><a class="btn btn-p" href="#contractors">${t("projEnq")}</a></div></div></section>`+finalBand();
+P.services=()=>phead(t("services"),t("svcP"))+`<section class="sec"><div class="wrap">${servicesGrid()}</div></section>`+finalBand();
+P.contractors=()=>{const who=[["Contractors","المقاولون"],["Developers","المطوّرون"],["Architects","المعماريون"],["Interior Designers","مصممو الديكور"],["Consultants","الاستشاريون"],["Project Managers","مدراء المشاريع"],["Commercial Clients","العملاء التجاريون"]];
+  return phead(t("contractors"),t("conP"))+`<section class="sec"><div class="wrap"><div class="head"><div class="eyebrow">${t("forWho")}</div></div><div class="chips">${who.map(w=>`<span class="tag" style="font-size:14px;padding:6px 12px">${esc(w[lang==="ar"?1:0])}</span>`).join("")}</div>
+  <div class="cta" style="margin:8px 0 34px"><a class="btn btn-p" href="#contractors" data-scroll="fw-project">${t("projEnq")}</a><a class="btn btn-o" href="#quote">${t("projQ")}</a><a class="btn btn-wa" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("Project enquiry")}">${IC.wa}${t("talk")}</a></div>
+  <div class="box"><h2 style="font-size:24px">${t("projEnq")}</h2>${formHTML("project")}</div></div></section>`};
+P.showroom=()=>phead(t("showroom"))+`<section class="sec"><div class="wrap">${D.showrooms.map(s=>showroomBlock(s,true)).join("")}</div></section>`+finalBand();
+P.news=()=>phead(t("news"))+`<section class="sec"><div class="wrap">${newsGrid()}</div></section>`+finalBand();
+P.faq=()=>phead(t("faq"))+`<section class="sec"><div class="wrap" style="max-width:900px">${D.faq.filter(f=>f.a||D.preview).map(f=>`<details class="faq"><summary>${esc(L(f.q))}</summary>${f.a?`<p>${esc(L(f.a))}</p>`:`<p>${tbc(lang==="ar"?"الإجابة بانتظار تأكيد الخليج للسيراميك":"Answer waiting for Gulf Ceramics to confirm")}</p>`}</details>`).join("")}<div class="cta" style="margin-top:24px"><a class="btn btn-wa" target="_blank" rel="noopener" data-track="whatsapp_click" href="${waLink("General enquiry")}">${IC.wa}${t("waus")}</a></div></div></section>`;
+let quotePrefill=null;
+P.quote=()=>phead(t("quote"),t("onReq"))+`<section class="sec"><div class="wrap" style="max-width:920px"><div class="box">${formHTML("quote",quotePrefill?{product:quotePrefill}:null)}</div><p class="lead" style="margin-top:18px;font-size:15px">${lang==="ar"?"تفضّل الاتصال؟":"Prefer a call?"} <a class="link" href="#callback">${t("callback")}</a></p></div></section>`;
+P.callback=()=>phead(t("callback"))+`<section class="sec"><div class="wrap" style="max-width:820px"><div class="box">${formHTML("callback")}</div></div></section>`;
+P.contact=()=>{const s=D.showrooms[0];return phead(t("contact"))+`<section class="sec"><div class="wrap"><div class="g g2"><div class="box"><h2 style="font-size:24px">${esc(lang==="ar"?C.nameAr:C.name)}</h2><dl class="info" style="margin-top:8px"><div><dt>${t("address")}</dt><dd>${esc(L(s.address))}</dd></div><div><dt>${t("phone")} · ${t("wa")}</dt><dd><span class="tel">${C.phone}</span></dd></div><div><dt>${t("email")}</dt><dd>${C.email?esc(C.email):tbc()||"—"}</dd></div><div><dt>${t("hours")}</dt>${s.hours.map(h=>`<dd style="font-weight:500">${esc(L(h))}</dd>`).join("")}</div></dl>
+  <div class="cta" style="margin-top:14px"><a class="btn btn-o" data-track="phone_click" href="${telHref}">${IC.tel}${t("call")}</a><a class="btn btn-wa" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("General enquiry")}">${IC.wa}${t("wa")}</a><a class="btn btn-o" data-track="directions_click" target="_blank" rel="noopener" href="${s.map}">${IC.pin}${t("dir")}</a></div>
+  <a href="${s.map}" target="_blank" rel="noopener" data-track="directions_click" style="margin-top:14px"><img src="${img("showroom-front.jpg")}" alt="Gulf Ceramics showroom, Al Mabela Road 10, Muscat. Open in Google Maps" style="border-radius:6px;aspect-ratio:16/9;object-fit:cover;width:100%"></a></div>
+  <div class="box"><h2 style="font-size:24px">${lang==="ar"?"أرسل رسالة":"Send a message"}</h2>${formHTML("contact")}</div></div></div></section>`};
+const LEGAL={privacy:{en:[["What this covers","This policy explains how Gulf Ceramics LLC handles information you send through this website."],["Information you give us","When you request a quotation, a call back or send an enquiry, you give us your name, contact details and the details of your requirement. Enquiries are sent to our team by WhatsApp, phone or email at your action."],["How we use it","We use your details only to answer your enquiry, prepare quotations and follow up on your request. We do not sell your information."],["Analytics","We may count page views and clicks on enquiry buttons to improve the website. This does not identify you personally."],["Your choices","Contact us to ask what information we hold about you or to have it removed."],["Contact","Gulf Ceramics LLC, Al Mabela Road 10, Muscat, Sultanate of Oman. Phone and WhatsApp: +968 9199 6500."]],
+ ar:[["نطاق السياسة","توضّح هذه السياسة كيف تتعامل الخليج للسيراميك ش.م.م مع المعلومات التي ترسلها عبر هذا الموقع."],["المعلومات التي تقدّمها","عند طلب عرض سعر أو معاودة اتصال أو إرسال استفسار، تزوّدنا باسمك وبيانات الاتصال وتفاصيل طلبك. تُرسل الاستفسارات إلى فريقنا عبر واتساب أو الهاتف أو البريد بإجراء منك."],["كيف نستخدمها","نستخدم بياناتك فقط للرد على استفسارك وإعداد عروض الأسعار ومتابعة طلبك. لا نبيع معلوماتك."],["التحليلات","قد نحصي مشاهدات الصفحات والنقرات على أزرار الاستفسار لتحسين الموقع دون تحديد هويتك."],["خياراتك","تواصل معنا للاستفسار عن المعلومات المحفوظة عنك أو لطلب حذفها."],["التواصل","الخليج للسيراميك ش.م.م، طريق المعبيلة 10، مسقط، سلطنة عُمان. الهاتف وواتساب: ‎+968 9199 6500."]]},
+ terms:{en:[["Using this website","This website gives general information about Gulf Ceramics LLC and its products. By using it you accept these terms."],["Product information","Photos and colours on screen can differ from the actual tile. Sizes, finishes and availability must be confirmed by our team before you order."],["Quotations","Prices are not published on this website. A quotation is valid only when issued by Gulf Ceramics in writing."],["Design visualisations","Room images marked as visualisations are illustrations, not photos of completed sites."],["Content","Text and images on this website belong to Gulf Ceramics LLC or are used with permission."],["Contact","Questions about these terms: phone and WhatsApp +968 9199 6500."]],
+ ar:[["استخدام الموقع","يقدّم هذا الموقع معلومات عامة عن الخليج للسيراميك ش.م.م ومنتجاتها. باستخدامك له فإنك تقبل هذه الشروط."],["معلومات المنتجات","قد تختلف الصور والألوان على الشاشة عن البلاط الفعلي. يجب تأكيد المقاسات والتشطيبات والتوفر من فريقنا قبل الطلب."],["عروض الأسعار","لا تُنشر الأسعار على هذا الموقع. لا يُعتدّ بعرض السعر إلا إذا صدر كتابياً عن الخليج للسيراميك."],["التصوّرات التصميمية","صور الغرف الموصوفة بأنها تصوّرات هي رسوم توضيحية وليست صور مواقع منفّذة."],["المحتوى","النصوص والصور في هذا الموقع ملك للخليج للسيراميك ش.م.م أو مستخدمة بإذن."],["التواصل","للاستفسار عن هذه الشروط: الهاتف وواتساب ‎+968 9199 6500."]]}};
+const legal=k=>phead(t(k))+`<section class="sec"><div class="wrap"><div class="prose">${tbc(t("draft"))}${LEGAL[k][lang].map(x=>`<h2>${esc(x[0])}</h2><p>${esc(x[1])}</p>`).join("")}</div></div></section>`;
+P.privacy=()=>legal("privacy");P.terms=()=>legal("terms");
+
+/* ---------- SEO per page ---------- */
+const SEO={home:["Gulf Ceramics LLC | Ceramic & Porcelain Tiles in Muscat, Oman","Ceramic and porcelain tiles for homes, commercial spaces and projects across Oman. Tile showroom on Al Mabela Road, Muscat. Request a quote on WhatsApp."],
+ about:["About Gulf Ceramics LLC | Tiles Company in Oman","Gulf Ceramics LLC supplies ceramic and porcelain tiles in Oman from its showroom in Al Mabela, Muscat."],
+ products:["Tiles Catalogue | Floor, Wall & Porcelain Tiles Oman","Search and filter ceramic and porcelain tiles by size, finish and category. 30×60, 60×60 and 60×120 tiles. Request a price."],
+ brands:["Brands & Product Origins | Gulf Ceramics Oman","Brands and countries of origin for tiles supplied by Gulf Ceramics LLC, Oman."],
+ inspiration:["Tile Inspiration | Bathroom, Kitchen & Living Room Ideas","Bathroom, kitchen and living room tile ideas from Gulf Ceramics, Muscat."],
+ projects:["Projects | Gulf Ceramics Oman","Tile projects supplied by Gulf Ceramics LLC in Oman."],
+ services:["Services | Tile Selection & Project Quotations Oman","Product consultation, tile selection help and project quotations from Gulf Ceramics, Muscat."],
+ contractors:["Project Tiles Oman | Contractors & Developers","Project enquiry and quotation for contractors, developers, architects and designers in Oman."],
+ why:["Why Gulf Ceramics | Tiles Supplier Oman","Quality tiles, a wide selection and project support from Gulf Ceramics LLC."],
+ showroom:["Tile Showroom Muscat | Gulf Ceramics, Al Mabela","Visit the Gulf Ceramics tile showroom on Al Mabela Road 10, Muscat. Opening hours, directions and contact."],
+ news:["News & Insights | Gulf Ceramics Oman","New products, showroom updates and tile guides from Gulf Ceramics."],
+ contact:["Contact Gulf Ceramics LLC | Muscat, Oman","Call, WhatsApp or visit Gulf Ceramics on Al Mabela Road 10, Muscat."],
+ faq:["Tile FAQ | Gulf Ceramics Oman","Answers about tile sizes, quotations, availability and showroom visits."],
+ quote:["Get a Quote | Tiles Oman","Request a tile quotation from Gulf Ceramics LLC, Oman."],callback:["Request a Call Back | Gulf Ceramics","Ask the Gulf Ceramics team to call you back."],
+ privacy:["Privacy Policy | Gulf Ceramics LLC",""],terms:["Terms & Conditions | Gulf Ceramics LLC",""]};
+
+/* ---------- shell ---------- */
+let prevHash="",catRoute=false;
+function parse(){let h=location.hash.replace(/^#/,"")||"home";
+  if(h==="products"&&catRoute&&prevHash!=="products"&&!prevHash.startsWith("p-")){F.cat.clear();catRoute=false}
+  if(h!==prevHash&&h.startsWith("c-")){FDEF.forEach(d=>F[d[0]].clear());F.q="";F.cat.add(h.slice(2));catRoute=true}
+  prevHash=h;
+  if(h.startsWith("p-"))return {page:"product",arg:h.slice(2),nav:"products"};
+  if(h.startsWith("c-"))return {page:"products",nav:"products"};
+  return P[h]?{page:h,nav:h}:{page:"home",nav:"home"}}
+function render(){
+  const r=parse(),root=document.getElementById("app");
+  document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+  const s=D.showrooms[0];
+  root.innerHTML=`${D.preview?`<div class="preview-note">${t("previewNote")}</div>`:""}
+  <div class="util"><div class="wrap"><a data-track="phone_click" href="${telHref}"><span class="tel">${C.phone}</span></a><span class="hide-s">${esc(L(s.address))}</span><span class="sp"></span><a href="#faq">${t("faq")}</a><a href="#callback" class="hide-s">${t("callback")}</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="${lang==="en"}">EN</button>|<button type="button" data-lang="ar" aria-pressed="${lang==="ar"}" style="font-family:var(--ar)">العربية</button></div></div></div>
+  <header class="nav"><div class="wrap"><a class="brand" href="#home" aria-label="Gulf Ceramics LLC"><b>GULF CERAMICS</b><span>الخليج للسيراميك</span></a>
+  <nav class="menu" id="menu" aria-label="Main">${NAV.map(n=>`<a href="#${n}" ${r.nav===n?'aria-current="page"':""}>${t(n)}</a>`).join("")}</nav>
+  <div class="acts"><a class="btn btn-wa btn-sm" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("General enquiry")}">${IC.wa}${t("wa")}</a><a class="btn btn-p btn-sm" href="#quote">${t("quote")}</a></div>
+  <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="menu" aria-label="${t("menu")}">&#9776;</button></div></header>
+  <main id="main">${r.page==="product"?P.product(r.arg):P[r.page]()}</main>
+  <footer><div class="wrap"><div class="cols"><div><div class="brand" style="margin-bottom:12px"><b style="color:#fff">GULF CERAMICS LLC</b><span style="color:#7fd3cb">الخليج للسيراميك ش.م.م</span></div><p style="max-width:38ch">${t("footAbout")}</p><p style="margin-top:12px">${esc(L(s.address))}<br><span class="tel">${C.phone}</span></p>
+  <p style="margin-top:12px"><b style="color:#fff">${t("follow")}:</b> <a style="display:inline" href="${C.instagram}" target="_blank" rel="noopener">Instagram</a></p></div>
+  <div><h4>${t("products")}</h4>${D.categories.slice(0,7).map(c=>`<a href="#c-${c.id}">${esc(L(c))}</a>`).join("")}</div>
+  <div><h4>${lang==="ar"?"الشركة":"Company"}</h4>${["about","why","services","projects","brands","inspiration","news","faq"].map(n=>`<a href="#${n}">${t(n)}</a>`).join("")}</div>
+  <div><h4>${t("contact")}</h4><a href="#showroom">${t("showroom")}</a><a href="#contact">${t("contact")}</a><a href="#quote">${t("quote")}</a><a href="#callback">${t("callback")}</a><a href="#contractors">${t("contractors")}</a><a data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("General enquiry")}">${t("wa")}</a><a data-track="directions_click" target="_blank" rel="noopener" href="${s.map}">Google Maps</a></div></div>
+  <div class="legal"><span>${t("rights")}</span><span><a href="#privacy">${t("privacy")}</a><a href="#terms">${t("terms")}</a></span></div></div></footer>
+  <a class="fab" data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("General enquiry")}" aria-label="WhatsApp ${C.phone}">${IC.wa}</a>
+  <nav class="mbar" aria-label="Quick actions"><a data-track="whatsapp_click" target="_blank" rel="noopener" href="${waLink("General enquiry")}">${IC.wa}${t("wa")}</a><a data-track="phone_click" href="${telHref}">${IC.tel}${t("mCall")}</a><a class="q" href="#quote">${IC.doc}${t("mQuote")}</a><a href="#products">${IC.search}${t("mSearch")}</a><a data-track="directions_click" target="_blank" rel="noopener" href="${s.map}">${IC.pin}${t("mDir")}</a></nav>`;
+  const seo=r.page==="product"?(()=>{const p=D.products.find(x=>x.slug===r.arg);return p?[`${p.name.en} ${(p.sizes||[]).join(" / ")} Tile | Gulf Ceramics Oman`,`${p.name.en} tile in ${(p.sizes||[]).join(", ")} cm. Request a price from Gulf Ceramics, Muscat.`]:SEO.products})():SEO[r.page];
+  document.title=seo[0];const md=document.querySelector('meta[name="description"]');if(md&&seo[1])md.setAttribute("content",seo[1]);
+  bindForms(root);bindProducts(root);
+  root.querySelector("#burger").addEventListener("click",e=>{const m=root.querySelector("#menu"),o=m.classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",o)});
+  root.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lang;try{localStorage.setItem("gc-lang",lang)}catch(e){}render()}));
+  root.querySelectorAll("[data-ic]").forEach(b=>b.addEventListener("click",()=>{inspCat=b.dataset.ic;render()}));
+  root.querySelectorAll(".thumbs button").forEach(b=>b.addEventListener("click",()=>{root.querySelector("#pmain").style.backgroundImage=`url('${b.dataset.im}')`;root.querySelectorAll(".thumbs button").forEach(x=>x.setAttribute("aria-pressed",x===b))}));
+  root.querySelectorAll("[data-lb]").forEach(b=>b.addEventListener("click",()=>{const l=document.createElement("div");l.className="lightbox";l.innerHTML=`<img src="${b.dataset.lb}" alt="${esc(b.dataset.cap)}"><button class="btn btn-o" style="color:#fff;border-color:#fff" type="button">${lang==="ar"?"إغلاق":"Close"}</button>`;l.addEventListener("click",()=>l.remove());document.body.appendChild(l);l.querySelector("button").focus()}));
+  root.querySelectorAll("[data-prefill]").forEach(a=>a.addEventListener("click",()=>{quotePrefill=a.dataset.prefill}));
+  root.querySelectorAll("[data-scroll]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();const el=document.getElementById(a.dataset.scroll);if(el)el.scrollIntoView({block:"start"})}));
+  track("page_view",{page:r.page+(r.arg?":"+r.arg:"")});
+}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-track]");if(a)track(a.dataset.track,{product:a.dataset.p||undefined})});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){const l=document.querySelector(".lightbox");if(l)l.remove()}});
+window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0)});
+render();
+})();
+</script>
+
+</body></html>
